@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+python3 -m venv .runtime
+.runtime/bin/python -m pip install -r requirements.txt
